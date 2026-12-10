@@ -4,6 +4,15 @@ Time-series forecasting on a chaotic system: synthetic double-pendulum trajector
 a simple baseline and an LSTM, evaluated by one-step error and by how long an
 autoregressive forecast stays accurate.
 
+## Relation to the research paper
+
+This repository is the public base of a research paper in development (supervised
+research at Ifes, Campus Colatina) on machine-learning forecasting of the double pendulum.
+The paper's own code, data and experiments are kept in a **private repository** while the
+study is under development and until publication. This public version is a simplified,
+independent reimplementation of the same pipeline: it shares the problem setup and the
+evaluation approach, but not the paper's experimental design or results.
+
 > **Status: work in progress.** Data generation is implemented and tested.
 > Training and evaluation are not implemented yet; see the roadmap below.
 
